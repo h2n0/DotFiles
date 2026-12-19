@@ -55,7 +55,7 @@ bindsym $mod+Return exec i3-sensible-terminal
 bindsym $mod+Shift+q kill
 
 # start dmenu (a program launcher)
-bindsym $mod+d exec --no-startup-id dmenu_run
+bindsym $mod+d exec --no-startup-id dmenu_run -sb "#DF7126"
 # A more modern dmenu replacement is rofi:
 # bindcode $mod+40 exec "rofi -modi drun,run -show drun"
 # There also is i3-dmenu-desktop which only displays applications shipping a
@@ -202,7 +202,7 @@ bar {
 }
 
 
-
+# Colors and things
 
 client.focused          #f0853f #DF7126 #ffffff #FF00FF   #285577
 client.focused_inactive #333333 #a85d2b #ffffff #FF00FF   #5f676a
@@ -213,7 +213,14 @@ client.placeholder      #000000 #0c0c0c #ffffff #FF00FF   #0c0c0c
 client.background       #ffffff
 
 
+# Default locations for programs
+assign [class="code"] $ws2
+assign [class="firefox-esr"] $ws3
+assign [class="Blender"] $ws4
+assign [class="Aseprite"] $ws4
 
 
 
+
+# On boot commands
 exec -no-startup-id feh --bg-fill ~/.config/wp.jpg
