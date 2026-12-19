@@ -211,3 +211,9 @@ client.urgent           #2f343a #900000 #ffffff #FF00FF   #900000
 client.placeholder      #000000 #0c0c0c #ffffff #FF00FF   #0c0c0c
 
 client.background       #ffffff
+
+
+
+
+
+exec -no-startup-id feh --bg-fill ~/.config/wp.jpg
